@@ -1,4 +1,4 @@
-# Investigación sobre JAX
+# 🔎 Investigación sobre JAX
 
 ## Descripción
 Este repositorio contiene una actividad de investigación sobre la librería **JAX**, realizada para el Máster de FP en Inteligencia Artificial y Big Data. El objetivo principal es explorar las capacidades de JAX y compararlas con otros frameworks populares como PyTorch y TensorFlow.
