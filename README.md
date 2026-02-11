@@ -22,6 +22,7 @@ El ecosistema de JAX incluye varias bibliotecas complementarias que amplían sus
 Este repositorio incluye un ejemplo práctico para comparar JAX, PyTorch y TensorFlow:
 
 - `comparativa_jax_pt_tf.ipynb`: Un cuaderno que implementa un problema de regresión lineal utilizando los tres frameworks. Se analizan aspectos como sintaxis, facilidad de uso y rendimiento.
+- `ejemplo_jax_mnist.ipynb`: Cuaderno que reimplementa el ejercicio de MNIST visto en clase con Keras, pero usando JAX, Flax y Optax, mostrando carga de datos, definición de CNN, entrenamiento manual con gradientes y evaluación sobre el test.
 
 ## Bibliografía
 - [Documentación oficial de JAX](https://jax.readthedocs.io)
